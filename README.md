@@ -1,4 +1,11 @@
 <details>
+ <summary><b>2027</b></summary>
+ <ul>
+   <li>quantitative finance: synthetic data generator</li>
+   <li>agentic frontend engineering platform</li>
+ </ul>
+</details>
+<details>
  <summary><b>2026</b></summary>
  <ul>
    <li><a href="https://github.com/ummagohil/sudoku-app">sudoku app</li>
