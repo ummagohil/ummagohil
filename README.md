@@ -3,6 +3,7 @@
  <ul>
    <li>quantitative finance: synthetic data generator</li>
    <li>agentic frontend engineering platform</li>
+  <li>blue plaques, london history tour</li>
  </ul>
 </details>
 <details>
